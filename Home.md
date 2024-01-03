@@ -135,6 +135,3 @@ Your contributions are always welcome! If you have any suggestions or want to im
 ## Author
 - **Arpan Biswas**
 
-
-## License
-This project is open-sourced under the MIT License. See the [LICENSE](LICENSE) file for details.
